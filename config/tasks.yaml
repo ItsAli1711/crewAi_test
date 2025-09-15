@@ -1,0 +1,33 @@
+task_research:
+  description: >
+    Research the criminal case: {case}. Search for comprehensive information including background, 
+    timeline of events, key people involved, evidence, investigations, and any legal proceedings. 
+    Use reliable sources and document all findings with proper citations.
+  expected_output: >
+    A comprehensive research report on {case} containing:
+    1. Case overview and background
+    2. Detailed timeline of events
+    3. Key people involved (victims, suspects, investigators)
+    4. Evidence and investigative findings
+    5. Legal proceedings and outcomes (if any)
+    6. Current status of the case
+    7. List of all sources and references used
+    
+    Format the output as a structured report with clear sections and proper citations.
+
+task_write:
+  description: >
+    Write a compelling investigative article about {case} based on the research provided. 
+    Create an engaging narrative that presents the facts clearly while maintaining journalistic integrity. 
+    Ensure all information is properly attributed to sources.
+  expected_output: >
+    A well-structured investigative article on {case} including:
+    1. Compelling headline and introduction
+    2. Clear narrative structure telling the story chronologically
+    3. Analysis of key evidence and investigative findings
+    4. Discussion of any theories or suspects
+    5. Current status and any ongoing developments
+    6. Conclusion summarizing the case's significance
+    7. Proper citations and references
+    
+    The article should be between 1500-2500 words, written in a professional journalistic style.

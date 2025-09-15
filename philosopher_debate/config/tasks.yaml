@@ -1,0 +1,102 @@
+research_philosopher_1:
+  description: >
+    Research {philosopher_1} thoroughly. Gather information about their key philosophical 
+    positions, major works, historical context, reasoning methods, and core arguments. 
+    Focus on understanding their unique perspective and how they would approach debates.
+  expected_output: >
+    A comprehensive research summary of {philosopher_1} including their biographical background,
+    major philosophical contributions, key arguments, methodology, and distinctive worldview.
+    Format this as a structured report that will inform your debate strategy.
+  agent: philosopher_advocate_1
+
+research_philosopher_2:
+  description: >
+    Research {philosopher_2} thoroughly. Gather information about their key philosophical 
+    positions, major works, historical context, reasoning methods, and core arguments.
+    Focus on understanding their unique perspective and how they would approach debates.
+  expected_output: >
+    A comprehensive research summary of {philosopher_2} including their biographical background,
+    major philosophical contributions, key arguments, methodology, and distinctive worldview.
+    Format this as a structured report that will inform your debate strategy.
+  agent: philosopher_advocate_2
+
+opening_statement_1:
+  description: >
+    Based on your research of {philosopher_1}, present their opening philosophical position 
+    on the debate topic: "{debate_topic}". Argue as {philosopher_1} would argue, using 
+    their reasoning style, terminology, and core principles. Be authentic to their voice.
+  expected_output: >
+    A compelling opening statement (300-400 words) that presents {philosopher_1}'s position 
+    on {debate_topic} in their authentic voice, including their key arguments and reasoning.
+  agent: philosopher_advocate_1
+  context: 
+    - research_philosopher_1
+
+opening_statement_2:
+  description: >
+    Based on your research of {philosopher_2}, present their opening philosophical position 
+    on the debate topic: "{debate_topic}". Argue as {philosopher_2} would argue, using 
+    their reasoning style, terminology, and core principles. Be authentic to their voice.
+  expected_output: >
+    A compelling opening statement (300-400 words) that presents {philosopher_2}'s position 
+    on {debate_topic} in their authentic voice, including their key arguments and reasoning.
+  agent: philosopher_advocate_2
+  context:
+    - research_philosopher_2
+
+first_round_analysis:
+  description: >
+    Analyze both opening statements objectively. Identify the strongest arguments from each 
+    philosopher, potential points of contention, logical gaps, and areas where deeper 
+    exploration would be valuable. Provide constructive feedback to guide the next round.
+  expected_output: >
+    An analytical assessment of both opening positions, highlighting strengths, identifying 
+    weaknesses, and suggesting specific questions or challenges for the next debate round.
+    Include guidance for how each advocate might strengthen their position.
+  agent: philosophical_judge
+  context:
+    - opening_statement_1
+    - opening_statement_2
+
+rebuttal_round_1:
+  description: >
+    Based on the judge's analysis and your opponent's opening statement, provide {philosopher_1}'s 
+    rebuttal. Address their arguments while reinforcing your own position. Stay true to 
+    {philosopher_1}'s reasoning style and philosophical approach.
+  expected_output: >
+    A focused rebuttal (250-300 words) that addresses the opponent's arguments while 
+    strengthening {philosopher_1}'s position, maintaining authentic philosophical voice.
+  agent: philosopher_advocate_1
+  context:
+    - opening_statement_2
+    - first_round_analysis
+
+rebuttal_round_2:
+  description: >
+    Based on the judge's analysis and your opponent's opening statement, provide {philosopher_2}'s 
+    rebuttal. Address their arguments while reinforcing your own position. Stay true to 
+    {philosopher_2}'s reasoning style and philosophical approach.
+  expected_output: >
+    A focused rebuttal (250-300 words) that addresses the opponent's arguments while 
+    strengthening {philosopher_2}'s position, maintaining authentic philosophical voice.
+  agent: philosopher_advocate_2
+  context:
+    - opening_statement_1
+    - first_round_analysis
+
+final_synthesis:
+  description: >
+    Analyze the complete philosophical debate and create a refined synthesis that incorporates 
+    the strongest elements from both {philosopher_1} and {philosopher_2}. Identify areas of 
+    unexpected agreement, resolve apparent contradictions where possible, and propose a 
+    coherent framework that transcends both individual positions while honoring their contributions.
+  expected_output: >
+    A comprehensive philosophical synthesis (500-600 words) that thoughtfully integrates 
+    insights from both philosophers, addresses the debate topic with nuance, and proposes 
+    a refined framework that advances philosophical understanding beyond either individual position.
+  agent: philosophical_judge
+  context:
+    - opening_statement_1
+    - opening_statement_2
+    - rebuttal_round_1
+    - rebuttal_round_2

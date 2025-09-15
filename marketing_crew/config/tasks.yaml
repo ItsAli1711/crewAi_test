@@ -1,0 +1,133 @@
+#market_research,prepare_marketing_strategy,
+market_research:
+  description: >
+    Conduct real-time market research to gather data on current market trends, customer preferences,opportunities/challenges in the industry and competitor strategies. Use surveys, interviews, and online research tools to collect relevant information.
+    Focus on understanding the target audience, market size, growth potential, and key players in the market.
+    <Product Name>{product_name}</Product Name>
+    <Product Description>{product_description}</Product Description>
+    <Target Audience>{target_audience}</Target Audience>
+    <Budget>{budget}</Budget>
+
+    Current date: {current_date}
+  expected_output: >
+    A comprehensive market research report containing:
+    1. Overview of the market landscape
+    2. Analysis of customer demographics and preferences
+    3. Identification of market trends and growth opportunities
+    4. Competitive analysis including strengths, weaknesses, opportunities, and threats (SWOT)
+    5. Insights into potential challenges and risks in the market
+    6. Recommendations for targeting the audience effectively
+
+    Format the output as a structured report with clear sections and proper citations.
+prepare_marketing_strategy:
+  description: >
+    Develop a marketing strategy that aligns with the company's goals and objectives. The strategy should include target audience segmentation, positioning, messaging, and marketing channels.
+    <Product Name>{product_name}</Product Name>
+    <Product Description>{product_description}</Product Description>
+    <Target Audience>{target_audience}</Target Audience>
+
+    Current date: {current_date}
+    Refer to the market research report for insights and building the strategy.
+
+  expected_output: >
+    A detailed marketing strategy document that includes:
+    - Target audience segmentation
+    - Required budget
+    - Recommended marketing channels
+    - Plan of action for the week containing 3 blogs to write, 2 reels to film, and 5 social media posts to create
+    - Key performance indicators (KPIs) to measure success
+    Store the marketing strategy in 'resources/drafts/marketing_strategy.md'.    
+create_content_calendar:
+  description: >
+    Create a content calendar for the next month that outlines the schedule for blog posts, social media updates, and other marketing content. The calendar should include publication dates, content topics, and responsible team members.
+    <Product Name>{product_name}</Product Name>
+    <Product Description>{product_description}</Product Description>
+    <Target Audience>{target_audience}</Target Audience>
+
+    Current date: {current_date}
+    Refer to the marketing strategy document for guidance on content themes and topics.    
+  expected_output: >
+    A content calendar in a tabular format that includes:
+    - Dates for each piece of content
+    - Content topics and themes
+    - Assigned team members responsible for creation and publication
+    - Notes on content format (e.g., blog post, social media update, video)
+    Store the content calendar in 'resources/drafts/content_calendar.md'.
+prepare_post_drafts:
+  description: >
+    Prepare drafts for the upcoming social media posts and blog articles as outlined in the content calendar. Ensure that the content is engaging, aligns with the brand voice, and is optimized for the target audience.
+    <Product Name>{product_name}</Product Name>
+    <Product Description>{product_description}</Product Description>
+    <Target Audience>{target_audience}</Target Audience>
+
+    Current date: {current_date}
+    Refer to the content calendar for specific topics and deadlines.    
+  expected_output: >
+    Drafts for:
+    - 3 blog posts (each between 800-1200 words)
+    - 3 social media posts:LinkedIn,Twitter,Instagram (including captions and hashtags)
+    - 2 reels scripts (including key messages and call-to-actions)
+    Store all drafts in 'resources/drafts/' with appropriate filenames indicating the content type and topic.
+prepare_scripts_for_reels:
+  description: >
+    Prepare engaging scripts for the upcoming reels as outlined in the content calendar. Ensure that the scripts are concise, capture attention quickly, and include clear calls to action.
+    <Product Name>{product_name}</Product Name>
+    <Product Description>{product_description}</Product Description>
+    <Target Audience>{target_audience}</Target Audience>
+
+    Current date: {current_date}
+    Refer to the content calendar for specific topics and deadlines.
+  expected_output: >
+    Scripts for Instagram reels that include:
+    - A catchy opening to grab attention within the first few seconds
+    - Key messages that align with the brand and marketing strategy
+    - A clear call to action (e.g., visit website, follow page, share content)
+    Store the scripts in 'resources/drafts/reel_scripts/' in markdown format with appropriate filenames indicating the topic.
+content_research_for_blogs:
+  description: >
+    Conduct research for blog topics that align with the content calendar and marketing strategy. The research should include keyword analysis, competitor blogs, and industry trends.
+    <Product Name>{product_name}</Product Name>
+    <Product Description>{product_description}</Product Description>
+    <Target Audience>{target_audience}</Target Audience>
+
+    Current date: {current_date}
+
+  expected_output: >
+    A research report that includes:
+    - Keyword analysis
+    - Competitor blog insights
+    - Industry trends
+    - Suggested blog topics and outlines
+
+draft_blogs:
+  description: >
+    Draft blogs based on the research report and content calendar. Each blog should be well-structured, engaging, and optimized for SEO.
+    <Product Name>{product_name}</Product Name>
+    <Product Description>{product_description}</Product Description>
+    <Target Audience>{target_audience}</Target Audience>
+
+    Current date: {current_date}
+
+  expected_output: >
+    Drafts for blogs that include:
+    - Engaging introductions
+    - Well-structured content
+    - SEO optimization
+    - Ready for review and feedback
+    Each draft should be ready for review and saved in 'resources/drafts/blogs/' folder in markdown format.
+
+seo_optimization:
+  description: >
+    Optimize the drafted blogs for search engines to improve visibility and drive organic traffic. This includes keyword optimization, meta tags, and internal linking.
+    <Product Name>{product_name}</Product Name>
+    <Product Description>{product_description}</Product Description>
+    <Target Audience>{target_audience}</Target Audience>
+
+    Current date: {current_date}
+
+  expected_output: >
+    SEO-optimized blogs that include:
+    - Keyword-rich titles and headings
+    - Meta descriptions
+    - Internal links
+    - Ready for final review and publication                
